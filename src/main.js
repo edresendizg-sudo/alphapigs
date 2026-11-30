@@ -251,3 +251,26 @@ document.querySelector('#send-another').addEventListener('click', () => {
   formError.hidden = true;
   quoteForm.elements.name.focus();
 });
+
+// Hero video: autoplays muted (browser rule); the button turns sound on from the start.
+const heroVideo = document.querySelector('#hero-video');
+const heroSound = document.querySelector('#hero-sound');
+if (heroVideo) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    heroVideo.removeAttribute('autoplay');
+    heroVideo.pause();
+    heroVideo.controls = true;
+  }
+  heroSound?.addEventListener('click', () => {
+    const turnOn = heroVideo.muted;
+    heroVideo.muted = !turnOn;
+    if (turnOn) {
+      heroVideo.currentTime = 0;
+      heroVideo.play().catch(() => {});
+    }
+    heroSound.setAttribute('aria-pressed', String(turnOn));
+    heroSound.setAttribute('aria-label', turnOn ? 'Turn sound off' : 'Turn sound on');
+    document.querySelector('#hero-sound-label').textContent = turnOn ? 'Sound off' : 'Sound on';
+    document.querySelector('#hero-sound-waves').setAttribute('opacity', turnOn ? '1' : '0.35');
+  });
+}
