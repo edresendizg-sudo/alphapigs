@@ -475,8 +475,8 @@ def build_vs():
 
 def build_compare():
     path = "/compare/storage-pig-brands/"
-    title = "Comparing Storage Pig Brands: Retesa, EXA, Kraft, Gallegos & AlphaPigs | AlphaPigs"
-    desc = "Shopping for a 4,100 ft³ storage pig? The specs to compare across brands like Retesa, EXA, Kraft, Gallegos and AlphaPigs — and the AP-4100's answers."
+    title = "Comparing Storage Pig Brands: Retesa, EXA, Kraft & AlphaPigs | AlphaPigs"
+    desc = "Shopping for a 4,100 ft³ storage pig? The specs to compare across brands like Retesa, EXA, Kraft and AlphaPigs — and the AP-4100's answers."
     checks = [
         ("Capacity and tolerance", "4,100 ft³ (± 3%)"),
         ("Recommended working tonnage", "170 to 190 US tons"),
@@ -494,7 +494,7 @@ def build_compare():
     ]
     rows = "".join(f"<tr><th scope=\"row\">{escape(a)}</th><td>{escape(b)}</td></tr>" for a, b in checks)
     body = f"""
-<p>Retesa, EXA, Kraft, Gallegos, AlphaPigs and other builders all make 4,100 ft³ horizontal storage pigs, and listings often show little more than "4100 cu ft" and "call for price." Two pigs of the same size can differ a lot in how they're built. Ask every seller the same questions, in writing.</p>
+<p>Retesa, EXA, Kraft, AlphaPigs and other builders all make 4,100 ft³ horizontal storage pigs, and listings often show little more than "4100 cu ft" and "call for price." Two pigs of the same size can differ a lot in how they're built. Ask every seller the same questions, in writing.</p>
 
 <h2>The checklist — with AlphaPigs' answers</h2>
 <div class="tbl"><table class="spec"><tr><th>What to ask</th><th>AlphaPigs AP-4100</th></tr>{rows}</table></div>
@@ -510,7 +510,7 @@ def build_compare():
 
 <h2>Get the AP-4100 numbers for your job</h2>
 <p>See the full <a href="/horizontal-storage-silo/">AP-4100 spec sheet</a>, estimate your count with the <a href="/#calc">calculator</a>, and send us the job for a quote.</p>
-<p class="fine">Retesa, EXA, Kraft and Gallegos are names of other manufacturers or sellers. AlphaPigs is not affiliated with them, and their names are used only to identify the products buyers compare.</p>
+<p class="fine">Retesa, EXA and Kraft are names of other manufacturers or sellers. AlphaPigs is not affiliated with them, and their names are used only to identify the products buyers compare.</p>
 {cta()}
 """
     ld = [article(path, "Comparing storage pig brands: what to check", desc),
