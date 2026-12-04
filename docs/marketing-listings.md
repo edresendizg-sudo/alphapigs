@@ -21,7 +21,9 @@ Photos to upload: `uploads/AlphaPigs-v2.jpg`, `uploads/alphapigs-6-hopper-sand.p
 > - Capacity: 4,100 cu ft (± 3%), single compartment
 > - Recommended working capacity: 170–190 US tons (about 173–183 tons of cement)
 > - Shell: 3/16" steel with internal structural rings (1/4" heavy-duty shell recommended for barite)
-> - Six (6) 45° hoppers, 30" cotton-pad aeration
+> - Six (6) 45° hoppers
+> - Aeration, your choice: Solimar #5055 fluidizer plates (30" carbon steel, 7 silicone disks) or 30" cotton pads
+> - Standard: BTI EasyAccess multi-angle valve neck extensions (0°–45°, no crawling under the pig) and BTI HD Handles
 > - 5" Sch. 40 discharge pipe with 6" butterfly valve at each hopper
 > - Four (4) 4" fill lines (two per side), dedicated 4" blow-down line
 > - 4" air control piping, 4" main butterfly valve, dual 4" check valves, dual pressure gauges
