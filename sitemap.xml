@@ -1,9 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://alphapigs.com/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alphapigs.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alphapigs.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alphapigs.com/"/>
+    <lastmod>2026-12-04</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://alphapigs.com/horizontal-storage-silo/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://alphapigs.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alphapigs.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alphapigs.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alphapigs.com/"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alphapigs.com/guides/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://alphapigs.com/guides/what-is-a-storage-pig/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alphapigs.com/guides/storage-pig-capacity/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alphapigs.com/guides/horizontal-pig-vs-vertical-silo/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://alphapigs.com/compare/storage-pig-brands/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://alphapigs.com/industries/oil-and-gas/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://alphapigs.com/industries/ready-mix-concrete/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://alphapigs.com/industries/soil-stabilization/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
   </url>
 </urlset>

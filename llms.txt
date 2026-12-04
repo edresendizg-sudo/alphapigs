@@ -1,7 +1,7 @@
 # AlphaPigs
 
-> AlphaPigs builds 4,100 ft³ portable horizontal storage pigs (also called guppies
-> or portable horizontal silos) for cement,
+> AlphaPigs builds 4,100 ft³ portable horizontal storage pigs (also called guppies,
+> portable cement silos or portable horizontal silos) for cement,
 > fly ash, lime, barite, catalyst and dry bulk powders. Delivered to site, filled
 > pneumatically, discharged on demand and moved to the next job. Sold factory-direct
 > to end users, distributors and rental & leasing companies.
@@ -18,9 +18,18 @@ Contact: sales@alphapigs.com · +1 (956) 606-3296 · https://alphapigs.com/#quot
 Construction, ready-mix & concrete, oil & gas, refining & petrochem, soil stabilization, power & utilities, and chemical & industrial — plus distributors and rental/leasing companies.
 
 ## Key pages / sections
-- [The Pigs](https://alphapigs.com/#pigs)
+- [AP-4100 horizontal storage silo](https://alphapigs.com/horizontal-storage-silo/) — full specs, capacity by material, delivery
 - [Pig calculator](https://alphapigs.com/#calc) — how many pigs a job needs by material and tonnage
-- [Industries](https://alphapigs.com/#industries)
-- [Who we sell to](https://alphapigs.com/#partners)
-- [Specs](https://alphapigs.com/#specs)
 - [Get a quote](https://alphapigs.com/#quote)
+- [En español](https://alphapigs.com/es/) — Spanish page with quote form
+
+## Guides
+- [What is a storage pig (guppy)?](https://alphapigs.com/guides/what-is-a-storage-pig/)
+- [How many tons does a 4,100 ft³ storage pig hold?](https://alphapigs.com/guides/storage-pig-capacity/) — cement about 173–183 tons per pig; never past 190 tons
+- [Horizontal storage pig vs. vertical silo](https://alphapigs.com/guides/horizontal-pig-vs-vertical-silo/)
+- [Comparing storage pig brands](https://alphapigs.com/compare/storage-pig-brands/) — what to ask every seller
+
+## Industries
+- [Oil & gas](https://alphapigs.com/industries/oil-and-gas/) — well cement, barite, bentonite
+- [Ready-mix & concrete](https://alphapigs.com/industries/ready-mix-concrete/) — cement, fly ash, slag
+- [Soil stabilization](https://alphapigs.com/industries/soil-stabilization/) — lime, cement
