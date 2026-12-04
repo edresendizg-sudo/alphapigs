@@ -239,20 +239,28 @@ SPECS = [
     ("Compartments", "Single (1) compartment"),
     ("Recommended working capacity", "170 to 190 US tons. Fluidization, pneumatic expansion (\"fluffing\") and bulk-density variances mean the pig is never filled to 100% of its volume."),
     ("Overloading", "Loading above the recommended range voids all warranties and risks deforming the landing gear, supports and shell."),
-    ("Shell", "3/16\" steel reinforced with internal structural rings"),
+    ("Shell", "Carbon steel, 3/16\" smooth exterior, internal structural rings and external top-shell stiffeners"),
     ("Barite", "A 1/4\" heavy-duty steel shell is recommended for barite (density and pneumatic abrasion)"),
-    ("Design pressure", "15 PSI operating pressure"),
-    ("Manhole", "One (1) 20\" full-opening hatch at dead center"),
-    ("Discharge cones", "Six (6) 45° hoppers"),
-    ("Aeration", "Your choice: Solimar #5055 fluidizer plates (30\" carbon steel plate with 7 silicone fluidizer disks) or 30\" cotton aeration pads"),
-    ("Discharge piping", "5\" Schedule 40 steel pipe with 6\" butterfly valves at each hopper"),
+    ("Pressure", "15 PSI operating; 27 PSI test"),
+    ("Manhole", "One (1) 20\" Knappco cast aluminum pressure cover with six (6) cam-type hold-downs, at the center hopper"),
+    ("Discharge cones", "Six (6) 45° conical hoppers with flanged bottoms for 6\" butterfly valves"),
+    ("Aeration", "Solimar #5055 fluidizer plate at each hopper (30\" carbon steel plate with 7 silicone fluidizer disks), or 30\" cotton aeration pads on request"),
+    ("Discharge piping", "5\" Schedule 40 steel pipe, aluminum adapter and cap at the rear, cleanout port at the front; 6\" butterfly valve at each hopper, operated from the roadside"),
     ("Valve access", "BTI EasyAccess multi-angle neck extensions (0°–45°) on the hopper valves: no crawling under the pig, clear of hot air lines (standard)"),
-    ("Valve handles", "BTI HD Handles: aluminum body, stainless steel trigger, offset for more leverage (standard)"),
+    ("Valve handles", "BTI HD (heavy-duty) curved valve handles with composite trigger and stainless steel lever tip (standard)"),
     ("Air control", "4\" steel piping on the curbside, 4\" main butterfly valve and dual 4\" check valves"),
     ("Blow-down", "Dedicated 4\" steel blow-down line at the rear"),
     ("Fill lines", "Four (4) 4\" steel fill lines — two roadside, two curbside"),
-    ("Gauges", "Dual system pressure gauges on the roadside"),
-    ("Setup", "Screw-jack legs that adjust to different heights, so the pig can be leveled where it sits"),
+    ("Gauges", "Dual liquid-filled 0–30 PSI pressure gauges on the roadside"),
+    ("Dimensions", "55 ft long · 102 in wide · 13 ft 9 in high"),
+    ("Landing gear", "Ten (10) screw-type jacks with sand shoes that adjust to different heights"),
+    ("Axle and suspension", "One (1) Meritor 5\" round axle, 25,000 lb, 77½\" track; two (2) 8-leaf springs"),
+    ("Brakes", "Air-actuated S-cam, 30/30 chambers, automatic slack adjusters"),
+    ("Wheels and tires", "Four (4) 22.5 × 8.25 steel disc wheels, 11R22.5 14-ply radial tires"),
+    ("Upper coupler", "3/8\" plate with 2\" kingpin"),
+    ("Lighting and access", "12 V Grote lighting, 7-way connector, conspicuity tape; roadside ladder, internal ladder and walkway platform"),
+    ("Blower", "Optional blower package, quoted separately from the pig"),
+    ("Ordering", "Built to order; lead time confirmed with your quote"),
     ("Moving", "Not designed to transport material. May only be moved empty, escorted by a trailing vehicle."),
 ]
 
@@ -275,10 +283,13 @@ def build_product():
         ("Is the AP-4100 the same as a guppy?", "Yes. Guppy, storage pig and portable horizontal silo are industry names for the same kind of towable dry bulk storage unit. The AP-4100 is a 4,100-cubic-foot horizontal storage pig."),
         ("How many tons of cement does the AP-4100 hold?", f"About {per_pig_text('Cement')} of Portland cement, an estimate based on filling 90–95% of the 4,100 ft³ volume. The pig is never loaded past 190 tons."),
         ("Do I need a level concrete pad?", "No. The pig stands on screw-jack legs that adjust to different heights, so it can be leveled where it sits."),
-        ("Do you deliver?", "Yes. We deliver to your door, at your yard or job site. Include the job location in your quote request."),
+        ("Do you deliver?", "Yes. We deliver to your door, at your yard or job site, or you can pick up in Laredo, Texas. Include the job location in your quote request."),
+        ("Is the AP-4100 in stock?", "Every AlphaPig is built to order. Lead time is confirmed with your quote."),
+        ("Can I get a blower?", "Yes. A blower package is available as an option, quoted separately from the pig."),
+        ("How big is the AP-4100?", "55 feet long, 102 inches wide and 13 feet 9 inches high."),
         ("Can I move it full?", "No. The pig is not designed to transport material. It may only be moved empty, escorted by a trailing vehicle."),
         ("Do you rent or lease the AP-4100?", "No. AlphaPigs sells only, factory-direct, to end users, distributors and rental and leasing companies."),
-        ("What comes standard on the AP-4100?", "BTI EasyAccess multi-angle neck extensions (0°–45°) and BTI HD Handles on the hopper valves, plus your choice of Solimar #5055 fluidizer plates or 30-inch cotton aeration pads."),
+        ("What comes standard on the AP-4100?", "BTI EasyAccess multi-angle neck extensions (0°–45°) and BTI HD Handles on the hopper valves, and a Solimar #5055 fluidizer plate at each hopper (30-inch cotton aeration pads on request)."),
     ]
     body = f"""
 <h2>A storage pig built for repeated jobs</h2>
@@ -304,15 +315,15 @@ def build_product():
 <p>Full drawings, options and a printable spec sheet come with every quote.</p>
 
 <h2>Delivery and setup</h2>
-<p>We deliver to your door — your yard or the job site. The pig stands on screw-jack legs that adjust to different heights, so it can be leveled on the ground where it sits. A bulk tanker fills it pneumatically through the fill lines, and crews discharge on demand through the hoppers.</p>
+<p>We deliver to your door — your yard or the job site — or you can pick up in Laredo, Texas. The pig stands on ten screw-type jacks with sand shoes that adjust to different heights, so it can be leveled on the ground where it sits. A bulk tanker fills it pneumatically through the fill lines, and crews discharge on demand through the hoppers.</p>
 {SAFETY}
 
 <h2>Standard on every AlphaPig</h2>
 <p>These come standard on the AP-4100, not as extras on the quote:</p>
 <ul class="ticks">
 <li><strong>BTI EasyAccess multi-angle neck extensions.</strong> The hopper valve stems angle from 0° to 45°, so crews open and close the valves standing up — no crawling under the pig and clear of hot air supply lines.</li>
-<li><strong>BTI HD Handles.</strong> Heavy-duty valve handles with an aluminum body, stainless steel trigger and an offset that gives more leverage.</li>
-<li><strong>Your choice of aeration.</strong> Solimar #5055 fluidizer plates — a 30" carbon steel plate with 7 silicone fluidizer disks — or 30" cotton aeration pads, which some operators prefer for dry cement and lime.</li>
+<li><strong>BTI HD Handles.</strong> Heavy-duty curved valve handles with a composite trigger and stainless steel lever tip.</li>
+<li><strong>Solimar #5055 fluidizer plates.</strong> A 30" carbon steel plate with 7 silicone fluidizer disks at each hopper, in place of fabric aeration pads. Prefer 30" cotton pads? Ask for them with your quote.</li>
 </ul>
 <p class="note">BTI, EasyAccess and Solimar are brands of their respective manufacturers (Bulk Tank Inc. and Solimar Pneumatics).</p>
 
@@ -334,11 +345,14 @@ def build_product():
     ld = [{"@type": "Product", "name": "AlphaPig AP-4100 Horizontal Storage Silo", "sku": "AP-4100",
            "brand": {"@type": "Brand", "name": "AlphaPigs"}, "manufacturer": ORG,
            "image": f"{SITE}/uploads/AlphaPigs-v2.jpg", "url": SITE + path,
+           "depth": {"@type": "QuantitativeValue", "value": 55, "unitCode": "FOT"},
+           "width": {"@type": "QuantitativeValue", "value": 102, "unitCode": "INH"},
+           "height": {"@type": "QuantitativeValue", "value": 165, "unitCode": "INH"},
            "category": "Portable dry bulk storage silo",
            "alternateName": ["AlphaPig", "Guppy", "Storage pig", "Portable horizontal silo", "Portable cement silo"],
            "description": "4,100 cubic-foot portable horizontal storage pig (silo) for cement, fly ash, slag, lime, bentonite, barite, catalysts and mineral & chemical powders.",
-           "additionalProperty": [{"@type": "PropertyValue", "name": k, "value": v} for k, v in SPECS if k not in ("Overloading", "Moving")],
-           "offers": {"@type": "AggregateOffer", "availability": "https://schema.org/InStock", "priceCurrency": "USD",
+           "additionalProperty": [{"@type": "PropertyValue", "name": k, "value": v} for k, v in SPECS if k not in ("Overloading", "Moving", "Blower", "Ordering")],
+           "offers": {"@type": "AggregateOffer", "availability": "https://schema.org/MadeToOrder", "priceCurrency": "USD",
                       "seller": ORG, "businessFunction": "http://purl.org/goodrelations/v1#Sell"}},
           faq_ld(faqs), breadcrumb([("AlphaPigs", "/"), ("AP-4100 horizontal storage silo", path)])]
     write(path, page(path, title=title, desc=desc, h1="AP-4100 horizontal storage silo", eyebrow="The AlphaPig · 4,100 ft³",
@@ -495,14 +509,18 @@ def build_compare():
         ("Maximum load and what overloading does to the warranty", "190 tons max; overloading voids all warranties"),
         ("Shell thickness", "3/16\" steel with internal structural rings; 1/4\" recommended for barite"),
         ("Number and angle of hoppers", "Six (6) 45° hoppers"),
-        ("Aeration type — and is there a choice?", "Your choice, standard: Solimar #5055 fluidizer plates (30\", 7 silicone disks) or 30\" cotton pads"),
+        ("Aeration type — fabric pads or fluidizer plates?", "Standard: Solimar #5055 fluidizer plate at each hopper (30\", 7 silicone disks); 30\" cotton pads on request"),
         ("Discharge piping and valves", "5\" Schedule 40 pipe, 6\" butterfly valve at each hopper"),
         ("Can crews open the valves without crawling under the pig? Is a multi-angle valve extension standard or extra?", "Standard: BTI EasyAccess multi-angle neck extensions (0°–45°)"),
         ("Are heavy-duty valve handles standard or extra?", "Standard: BTI HD Handles"),
         ("Fill lines", "Four (4) 4\" lines, two per side"),
-        ("Design pressure", "15 PSI operating pressure"),
+        ("Operating and test pressure", "15 PSI operating, 27 PSI test"),
+        ("Overall height (clearance)", "13 ft 9 in"),
+        ("Landing gear", "Ten (10) screw-type jacks with sand shoes"),
         ("Legs and leveling", "Screw-jack legs that adjust to different heights"),
-        ("Delivery", "Delivered to your yard or job site"),
+        ("Delivery", "Delivered to your yard or job site, or pick up in Laredo, TX"),
+        ("In stock or built to order?", "Built to order; lead time confirmed with the quote"),
+        ("Blower included or extra?", "Optional, quoted separately"),
         ("Custom paint and logo", "Available on request"),
         ("Buy, rent or lease", "Sold factory-direct (no rentals)"),
     ]
@@ -627,8 +645,10 @@ def build_es():
         ("¿Es lo mismo que un guppy?", "Sí. Guppy, storage pig y silo horizontal portátil son nombres que usa la industria para el mismo tipo de unidad. El AlphaPig es un storage pig horizontal de 4,100 pies cúbicos."),
         ("¿Qué materiales puede almacenar?", "Cemento Portland, ceniza volante (fly ash), escoria (slag), cal, bentonita, barita, catalizadores y polvos minerales y químicos."),
         ("¿Se puede mover lleno?", "No. El pig no está diseñado para transportar material. Solo puede moverse vacío y escoltado por un vehículo detrás."),
-        ("¿Entregan en la obra?", "Sí. Entregamos hasta tu puerta, en tu patio o en la obra. El pig se apoya en patas de husillo (screw-jack) que se ajustan a distintas alturas, así que se puede nivelar donde quede."),
+        ("¿Entregan en la obra?", "Sí. Entregamos hasta tu puerta, en tu patio o en la obra, o puedes recogerlo en Laredo, Texas. El pig se apoya en patas de husillo (screw-jack) que se ajustan a distintas alturas, así que se puede nivelar donde quede."),
         ("¿Venden, rentan o arriendan?", "AlphaPigs solo vende, directo de fábrica, a usuarios finales, distribuidores y empresas de renta y arrendamiento. No rentamos ni arrendamos unidades."),
+        ("¿Tienen pigs en inventario?", "Cada AlphaPig se fabrica sobre pedido. El tiempo de entrega se confirma con tu cotización."),
+        ("¿Venden soplador (blower)?", "Sí, como opción. El soplador se cotiza aparte del pig."),
         ("¿Cuánto cuesta?", "Cotizamos cada pedido. Envía los datos de tu trabajo en el formulario o escribe a sales@alphapigs.com y una persona real te responde en un día hábil."),
         ("¿Puedo pedir pintura especial o el logo de mi empresa?", "Sí. Pídelo en el formulario de cotización y nuestro equipo confirma las opciones con tu cotización."),
     ]
@@ -637,14 +657,20 @@ def build_es():
         ("Capacidad de trabajo recomendada", "170 a 190 toneladas cortas (US). Nunca se llena al 100 % del volumen."),
         ("Sobrecarga", "Cargar por encima del rango recomendado anula todas las garantías."),
         ("Casco", "Acero de 3/16\" con anillos estructurales internos; para barita se recomienda casco de 1/4\""),
-        ("Presión de diseño", "15 PSI de operación"),
-        ("Tolvas", "Seis (6) tolvas a 45°"),
-        ("Aireación", "A elegir: placas fluidizadoras Solimar #5055 (placa de acero al carbón de 30\" con 7 discos fluidizadores de silicón) o almohadillas de algodón de 30\""),
+        ("Presión", "15 PSI de operación; 27 PSI de prueba"),
+        ("Medidas", "55 ft de largo · 102 in de ancho · 13 ft 9 in de alto"),
+        ("Tolvas", "Seis (6) tolvas cónicas a 45° con brida para válvula mariposa de 6\""),
+        ("Aireación", "Placa fluidizadora Solimar #5055 en cada tolva (acero al carbón de 30\" con 7 discos de silicón); almohadillas de algodón de 30\" a solicitud"),
         ("Descarga", "Tubo de acero cédula 40 de 5\" con válvulas mariposa de 6\" en cada tolva"),
         ("Acceso a válvulas", "Extensiones multiángulo BTI EasyAccess (0°–45°): sin meterse debajo del pig y lejos de las líneas de aire caliente (de línea)"),
-        ("Manijas", "Manijas BTI HD: cuerpo de aluminio, gatillo de acero inoxidable y más palanca (de línea)"),
+        ("Manijas", "Manijas BTI HD de uso rudo: gatillo de composite y punta de palanca de acero inoxidable (de línea)"),
         ("Líneas de llenado", "Cuatro (4) de 4\": dos del lado del camino y dos del lado de la banqueta"),
-        ("Patas", "Husillos (screw-jack) ajustables a distintas alturas"),
+        ("Patas", "Diez (10) gatos de husillo con zapatas, ajustables a distintas alturas"),
+        ("Eje y suspensión", "Un eje Meritor redondo de 5\", 25,000 lb, vía de 77½\"; dos muelles de 8 hojas"),
+        ("Frenos", "Leva S de aire, cámaras 30/30, ajustadores automáticos"),
+        ("Rines y llantas", "Cuatro rines de acero 22.5 × 8.25 con llantas radiales 11R22.5 de 14 capas"),
+        ("Soplador (blower)", "Opcional, se cotiza aparte del pig"),
+        ("Pedido", "Se fabrica sobre pedido; el tiempo de entrega se confirma con la cotización"),
     ]
     spec_rows = "".join(f"<tr><th scope=\"row\">{escape(k)}</th><td>{escape(v)}</td></tr>" for k, v in specs_es)
     mats = [("Cement", "Cemento"), ("Fly ash", "Ceniza volante"), ("Slag", "Escoria"), ("Lime", "Cal"), ("Bentonite", "Bentonita"),
@@ -671,8 +697,8 @@ def build_es():
 <h2>De línea en cada AlphaPig</h2>
 <ul class="ticks">
 <li><strong>Extensiones multiángulo BTI EasyAccess:</strong> los vástagos de las válvulas se inclinan de 0° a 45°, así que se operan de pie, sin meterse debajo del pig y lejos de las líneas de aire caliente.</li>
-<li><strong>Manijas BTI HD:</strong> manijas de uso pesado con cuerpo de aluminio, gatillo de acero inoxidable y más palanca.</li>
-<li><strong>Aireación a elegir:</strong> placas fluidizadoras Solimar #5055 (placa de acero al carbón de 30" con 7 discos de silicón) o almohadillas de algodón de 30".</li>
+<li><strong>Manijas BTI HD:</strong> manijas curvas de uso rudo con gatillo de composite y punta de palanca de acero inoxidable.</li>
+<li><strong>Placas fluidizadoras Solimar #5055:</strong> placa de acero al carbón de 30" con 7 discos de silicón en cada tolva, en lugar de cojines de tela. Si prefieres almohadillas de algodón de 30", pídelas en tu cotización.</li>
 </ul>
 
 <h2>Vendemos directo de fábrica</h2>

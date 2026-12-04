@@ -22,13 +22,15 @@ Photos to upload: `uploads/AlphaPigs-v2.jpg`, `uploads/alphapigs-6-hopper-sand.p
 > - Recommended working capacity: 170–190 US tons (about 173–183 tons of cement)
 > - Shell: 3/16" steel with internal structural rings (1/4" heavy-duty shell recommended for barite)
 > - Six (6) 45° hoppers
-> - Aeration, your choice: Solimar #5055 fluidizer plates (30" carbon steel, 7 silicone disks) or 30" cotton pads
-> - Standard: BTI EasyAccess multi-angle valve neck extensions (0°–45°, no crawling under the pig) and BTI HD Handles
+> - Standard: Solimar #5055 fluidizer plate at each hopper (30" carbon steel, 7 silicone disks); 30" cotton pads on request
+> - Standard: BTI EasyAccess multi-angle valve neck extensions (0°–45°, no crawling under the pig) and BTI HD valve handles
+> - 55 ft long · 102 in wide · 13 ft 9 in high · 15 PSI operating / 27 PSI test
+> - Ten (10) screw-type jacks with sand shoes; Meritor 25,000 lb axle, air S-cam brakes, 11R22.5 tires
+> - Built to order. Blower package optional (quoted separately). Delivered to site or pick up in Laredo, TX
 > - 5" Sch. 40 discharge pipe with 6" butterfly valve at each hopper
 > - Four (4) 4" fill lines (two per side), dedicated 4" blow-down line
 > - 4" air control piping, 4" main butterfly valve, dual 4" check valves, dual pressure gauges
-> - 15 PSI operating pressure, 20" full-opening manhole
-> - Screw-jack legs adjust to different heights to level on site
+> - 20" Knappco cast aluminum manhole cover
 > - Custom paint and company logo available
 > - Stores Portland cement, fly ash, slag, lime, bentonite, barite, catalysts and mineral & chemical powders
 >
