@@ -1,6 +1,6 @@
 # AlphaPigs — Launch checklist
 
-Everything needed to take **alphapigs.com** live and retire gallegossales.com.
+Everything needed to take **alphapigs.com** live.
 The site code is ready in this repo; the steps below are the ones that happen
 outside the code (DNS, Google, email).
 
@@ -28,13 +28,7 @@ At your domain registrar's DNS for alphapigs.com:
 - [ ] Submit again to confirm it now arrives. (Add FormSubmit's sender to contacts
       so Gmail keeps it in the inbox.)
 
-## 3) Take down gallegossales.com
-- [ ] This repo now serves alphapigs.com, so it no longer claims gallegossales.com.
-- [ ] At the GoDaddy DNS for **gallegossales.com**, remove the GitHub Pages records
-      (or point it elsewhere). Optionally set a redirect to alphapigs.com if you want
-      old links to land somewhere.
-
-## 4) Google
+## 3) Google
 - [ ] **Search Console** (https://search.google.com/search-console): add `alphapigs.com`
       (Domain property, verify via a DNS TXT record), then submit
       `https://alphapigs.com/sitemap.xml` and request indexing of the home page.
@@ -45,13 +39,13 @@ At your domain registrar's DNS for alphapigs.com:
 - [ ] (Optional) **Google Analytics 4** — create a property and send me the
       Measurement ID (`G-XXXXXXXX`); I'll add the tag to `index.html`.
 
-## 5) AI assistant visibility (already built in)
+## 4) AI assistant visibility (already built in)
 - `robots.txt` welcomes GPTBot, ClaudeBot, PerplexityBot, Google-Extended, Bingbot,
   CCBot, etc.; `llms.txt` summarizes the business; JSON-LD describes the Organization
   and the AP-4100 product. Nothing to do here — it strengthens over time as the site
   gets indexed and linked.
 
-## 6) Content to finalize
+## 5) Content to finalize
 - [x] **Phone number** — set to (956) 606-3296 (Twilio, forwards to the owner's phone),
       with a `tel:` link, JSON-LD `telephone` and llms.txt.
 - [ ] Confirm the hero/product photos are the final ones you want public.
