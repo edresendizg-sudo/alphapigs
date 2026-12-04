@@ -29,7 +29,7 @@ Photos to upload: `uploads/AlphaPigs-v2.jpg`, `uploads/alphapigs-6-hopper-sand.p
 > - Built to order. Blower package optional (quoted separately). Delivered to site or pick up in Laredo, TX
 > - 5" Sch. 40 discharge pipe with 6" butterfly valve at each hopper
 > - Four (4) 4" fill lines with 4" butterfly valves (two front, two rear), dedicated 4" blow-down line
-> - Air line with dual check valves and a tee for a portable blower; dual pressure gauges
+> - 3" air line with dual 3" check valves and a tee for a portable blower; dual pressure gauges
 > - 20" Knappco cast aluminum manhole cover
 > - Custom paint and company logo available
 > - Stores Portland cement, fly ash, slag, lime, bentonite, barite, catalysts and mineral & chemical powders
