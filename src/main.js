@@ -227,6 +227,11 @@ quoteForm.addEventListener('submit', async (event) => {
       body: new FormData(quoteForm)
     });
     if (!response.ok) throw new Error('Quote service rejected the request');
+    // Analytics: count the lead (no personal data is sent — only segment and material).
+    window.gtag?.('event', 'generate_lead', {
+      customer_segment: quoteForm.elements['Customer segment'].value,
+      material: quoteForm.elements.material?.value || ''
+    });
 
     const name = quoteForm.elements.name.value.trim();
     const firstName = name.split(/\s+/)[0];
@@ -250,6 +255,14 @@ document.querySelector('#send-another').addEventListener('click', () => {
   quoteForm.hidden = false;
   formError.hidden = true;
   quoteForm.elements.name.focus();
+});
+
+// Analytics: count taps on the phone number and email links.
+document.querySelectorAll('a[href^="tel:"], a[href^="mailto:"]').forEach((link) => {
+  link.addEventListener('click', () => {
+    const isPhone = link.getAttribute('href').startsWith('tel:');
+    window.gtag?.('event', isPhone ? 'click_to_call' : 'click_to_email', { link_location: link.closest('section')?.id || 'page' });
+  });
 });
 
 // Hero video: autoplays muted (browser rule); the button turns sound on from the start.
