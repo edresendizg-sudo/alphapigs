@@ -16,7 +16,7 @@ PHONE_TEL = "+19566063296"
 PHONE = "(956) 606-3296"
 EMAIL = "sales@alphapigs.com"
 MAKE_HOOK = "https://hook.us2.make.com/9k4k93ikzia3uqc8kgke6m18xapy2o84"
-ASSET_V = "20261204"
+ASSET_V = "20261210"
 
 # Calculator rules — must match src/main.js.
 MATERIALS = [("Cement", 94), ("Fly ash", 65), ("Lime", 60), ("Catalyst", 50),
@@ -102,9 +102,11 @@ def footer(lang):
                 ("English", [("/", "AlphaPigs home"), ("/horizontal-storage-silo/", "AP-4100 specs"),
                              ("/guides/", "Guides")])]
         tag = "Silos horizontales portátiles · Cemento · Catalizador · Polvos"
+        copy = "© 2026 Prone Industries LLC. AlphaPigs<sup>™</sup> es una marca de Prone Industries LLC."
     else:
         cols = FOOTER_LINKS_EN
         tag = "Portable storage pigs · Cement · Catalyst · Powders"
+        copy = "© 2026 Prone Industries LLC. AlphaPigs<sup>™</sup> is a trademark of Prone Industries LLC."
     col_html = "".join(
         f'<div><h2>{escape(t)}</h2><ul>' + "".join(f'<li><a href="{h}">{escape(x)}</a></li>' for h, x in links) + "</ul></div>"
         for t, links in cols)
@@ -117,7 +119,7 @@ def footer(lang):
     </div>
     {col_html}
   </div>
-  <p class="pf-copy">© 2026 AlphaPigs</p>
+  <p class="pf-copy">{copy}</p>
 </footer>"""
 
 

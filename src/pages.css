@@ -91,6 +91,7 @@ details p{margin:0 0 16px}
 .pf a{color:var(--ink)}
 .pf a:hover{color:var(--red)}
 .pf-copy{max-width:1180px;margin:0 auto;padding:0 16px 28px;font-size:14px;color:var(--muted)}
+.pf-copy sup{font-size:.6em;line-height:0}
 
 @media (max-width:860px){
   .hero-in{grid-template-columns:1fr}
