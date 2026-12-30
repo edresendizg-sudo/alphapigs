@@ -204,6 +204,17 @@ darkBuyerButtons.forEach((button) => {
 });
 renderAudience();
 
+// Spam senders: submissions that mention these domains are dropped quietly (no email, no lead).
+// The same block also lives in the Make scenario (filter after the webhook).
+const BLOCKED_SPAM_DOMAINS = ['ultraleadgeneration.com'];
+function isBlockedSubmission(formData) {
+  for (const value of formData.values()) {
+    const text = String(value).toLowerCase();
+    if (BLOCKED_SPAM_DOMAINS.some((domain) => text.includes(domain))) return true;
+  }
+  return false;
+}
+
 // Actual quote delivery with the original confirmation design retained.
 const confirmation = document.querySelector('#quote-confirmation');
 const submitButton = document.querySelector('#quote-submit');
@@ -222,16 +233,16 @@ quoteForm.addEventListener('submit', async (event) => {
   formError.hidden = true;
 
   try {
-    const response = await fetch(quoteForm.action, {
-      method: 'POST',
-      body: new FormData(quoteForm)
-    });
-    if (!response.ok) throw new Error('Quote service rejected the request');
-    // Analytics: count the lead (no personal data is sent — only segment and material).
-    window.gtag?.('event', 'generate_lead', {
-      customer_segment: quoteForm.elements['Customer segment'].value,
-      material: quoteForm.elements.material?.value || ''
-    });
+    const formData = new FormData(quoteForm);
+    if (!isBlockedSubmission(formData)) {
+      const response = await fetch(quoteForm.action, { method: 'POST', body: formData });
+      if (!response.ok) throw new Error('Quote service rejected the request');
+      // Analytics: count the lead (no personal data is sent — only segment and material).
+      window.gtag?.('event', 'generate_lead', {
+        customer_segment: quoteForm.elements['Customer segment'].value,
+        material: quoteForm.elements.material?.value || ''
+      });
+    }
 
     const name = quoteForm.elements.name.value.trim();
     const firstName = name.split(/\s+/)[0];

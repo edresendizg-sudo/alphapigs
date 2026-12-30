@@ -16,7 +16,7 @@ PHONE_TEL = "+19566063296"
 PHONE = "(956) 606-3296"
 EMAIL = "sales@alphapigs.com"
 MAKE_HOOK = "https://hook.us2.make.com/9k4k93ikzia3uqc8kgke6m18xapy2o84"
-ASSET_V = "20261210"
+ASSET_V = "20261230"
 
 # Calculator rules — must match src/main.js.
 MATERIALS = [("Cement", 94), ("Fly ash", 65), ("Lime", 60), ("Catalyst", 50),

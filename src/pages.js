@@ -6,6 +6,17 @@ document.querySelectorAll('a[href^="tel:"], a[href^="mailto:"]').forEach((link) 
   });
 });
 
+// Spam senders: submissions that mention these domains are dropped quietly (no email, no lead).
+// The same block also lives in the Make scenario (filter after the webhook).
+const BLOCKED_SPAM_DOMAINS = ['ultraleadgeneration.com'];
+function isBlockedSubmission(formData) {
+  for (const value of formData.values()) {
+    const text = String(value).toLowerCase();
+    if (BLOCKED_SPAM_DOMAINS.some((domain) => text.includes(domain))) return true;
+  }
+  return false;
+}
+
 const esForm = document.querySelector('#es-quote');
 if (esForm) {
   const SEGMENT_TO_REQUEST = { 'End users': 'End user', Distributors: 'Distributor', 'Rental & leasing companies': 'Rental company' };
@@ -28,13 +39,15 @@ if (esForm) {
     submit.textContent = 'Enviando…';
     error.hidden = true;
     try {
-      const response = await fetch(esForm.action, { method: 'POST', body: data });
-      if (!response.ok) throw new Error('Quote service rejected the request');
-      window.gtag?.('event', 'generate_lead', {
-        customer_segment: data.get('Customer segment'),
-        material: data.get('material'),
-        page_language: 'es'
-      });
+      if (!isBlockedSubmission(data)) {
+        const response = await fetch(esForm.action, { method: 'POST', body: data });
+        if (!response.ok) throw new Error('Quote service rejected the request');
+        window.gtag?.('event', 'generate_lead', {
+          customer_segment: data.get('Customer segment'),
+          material: data.get('material'),
+          page_language: 'es'
+        });
+      }
       esForm.hidden = true;
       thanks.hidden = false;
       thanks.focus();
